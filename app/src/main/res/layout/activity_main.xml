@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F2E8"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- PaintLab Logo -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎨"
+            android:textSize="64sp"
+            android:layout_marginTop="32dp"/>
+
+        <!-- Application Name -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PaintLab"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="#345345"/>
+
+        <!-- Tagline -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learn. Mix. Create."
+            android:textSize="18sp"
+            android:textColor="#64776A"
+            android:layout_marginBottom="48dp"/>
+
+        <!-- Welcome Message -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Artist!"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#345345"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover your creativity, one brushstroke at a time."
+            android:textSize="17sp"
+            android:textColor="#64776A"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Painting Level Button -->
+
+        <Button
+            android:id="@+id/btnPaintingLevel"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Painting Level"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#345345"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Begin your personalized painting journey."
+            android:textSize="14sp"
+            android:textColor="#64776A"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Footer -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Your personal painting studio"
+            android:textSize="13sp"
+            android:textColor="#64776A"
+            android:layout_marginTop="56dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
